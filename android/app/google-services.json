@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "928477704078",
+    "project_id": "notes-with--firebase",
+    "storage_bucket": "notes-with--firebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:928477704078:android:93e82ce92b3426cbb3bedf",
+        "android_client_info": {
+          "package_name": "com.example.teseer_grad_project"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "928477704078-4i6d6r510ruhc42g19reeeaiib5ei38f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNaj2eCD_3hbtan-3dFTuUNJP_ft2tW70"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "928477704078-4i6d6r510ruhc42g19reeeaiib5ei38f.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "928477704078-cr0t9t6b7n0ojrs6o7af9kdcqq6vlr9k.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.notesApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
